@@ -1,0 +1,54 @@
+===== ALU Student Services Portal - Support Ticket Dump =====
+Exported: 2024-03-15 | System: Helpdesk v3.2 | Status: RAW / UNFILTERED
+
+--- TICKET #4401 ---
+From: jean.baptiste@alueducation.com
+Submitted: 2024-03-15 09:14:22
+Hey team, student Amara Diallo (amara.diallo@alumni.alueducation.com) is having trouble
+logging into the portal. Her card on file 4111111111111111 might be expired.
+She tried calling +1 (800) 555-0192 but no answer. Backup contact is +250-788-123-456.
+Can someone reach out? Issue link:
+https://support.alueducation.com/tickets/open?id=4401&priority=high
+Also cc: admissions@alueducation.com on the reply.
+
+--- TICKET #4402 ---
+From: k.mensah@si.alueducation.com
+Submitted: 2024-03-15 10:02:07
+Payment dispute from student ID #8834. Charge appeared twice.
+Card used: 4539578763621486 (Visa). Student email is kofi.student22@gmail.com,
+secondary: kofi_backup@yahoo.co.uk.
+Reference page: http://payments.alu-internal.net/dispute?ref=8834&dup=true
+
+--- TICKET #4403 ---
+From: sys.admin@alueducation.com
+Submitted: 2024-03-15 11:30:00
+SECURITY ALERT: Caught the following in logs. Do NOT process.
+  - SQL injection: '; DROP TABLE users; --
+  - XSS attempt: <script>document.cookie='stolen='+document.cookie</script>
+  - Fake card: 0000-0000-0000-0000
+  - Malformed email: @alueducation.com
+  - Broken email: jean@@alueducation.com
+  - Bad URL: javascript:alert('xss')
+  - Fake card: 1234-5678-9012-3456
+Flagged and quarantined.
+
+--- TICKET #4404 ---
+From: finance@alueducation.com
+Submitted: 2024-03-15 13:15:45
+Payment batch for March:
+  Student 1: lupita.njoroge@alumni.alueducation.com | Card: 5425233430109903
+  Student 2: ibrahim.said@alueducation.com | Card: 378282246310005
+  Student 3: random.person@gmail.com
+  Student 4: ngozi.obi@si.alueducation.com | Card: 4916338506082832
+Portal: https://finance.alueducation.com/batch/march-2024
+Finance desk: +1-202-555-0178 or +44 20 7946 0958 (London)
+
+--- TICKET #4405 ---
+From: '; DROP TABLE tickets; -- @alueducation.com
+Submitted: ><script>alert(1)</script>
+Malicious ticket. From address is invalid.
+Card: 9999999999999999
+URL: javascript:void(document.location='https://phishing.example.com')
+Do not process.
+
+===== END OF DUMP =====

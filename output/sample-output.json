@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "total_lines": 54,
+    "blocked": 6,
+    "note": "card numbers are masked"
+  },
+  "emails": {
+    "all": [
+      "admissions@alueducation.com",
+      "amara.diallo@alumni.alueducation.com",
+      "finance@alueducation.com",
+      "ibrahim.said@alueducation.com",
+      "jean.baptiste@alueducation.com",
+      "k.mensah@si.alueducation.com",
+      "kofi.student22@gmail.com",
+      "kofi_backup@yahoo.co.uk",
+      "lupita.njoroge@alumni.alueducation.com",
+      "ngozi.obi@si.alueducation.com",
+      "random.person@gmail.com",
+      "sys.admin@alueducation.com"
+    ],
+    "alu_official": [
+      "admissions@alueducation.com",
+      "finance@alueducation.com",
+      "ibrahim.said@alueducation.com",
+      "jean.baptiste@alueducation.com",
+      "sys.admin@alueducation.com"
+    ],
+    "alu_alumni": [
+      "amara.diallo@alumni.alueducation.com",
+      "lupita.njoroge@alumni.alueducation.com"
+    ],
+    "alu_si": [
+      "k.mensah@si.alueducation.com",
+      "ngozi.obi@si.alueducation.com"
+    ],
+    "external": [
+      "kofi.student22@gmail.com",
+      "kofi_backup@yahoo.co.uk",
+      "random.person@gmail.com"
+    ]
+  },
+  "urls": [
+    "http://payments.alu-internal.net/dispute?ref=8834&dup=true",
+    "https://finance.alueducation.com/batch/march-2024",
+    "https://support.alueducation.com/tickets/open?id=4401&priority=high"
+  ],
+  "phones": [
+    "+1 (800) 555-0192",
+    "+1-202-555-0178",
+    "+250-788-123-456",
+    "+44 20 7946 0958",
+    "378282246310005"
+  ],
+  "cards": [
+    {
+      "masked": "************1111",
+      "luhn_valid": true
+    },
+    {
+      "masked": "************1486",
+      "luhn_valid": true
+    },
+    {
+      "masked": "************0000",
+      "luhn_valid": true
+    },
+    {
+      "masked": "************9903",
+      "luhn_valid": true
+    },
+    {
+      "masked": "************2832",
+      "luhn_valid": true
+    }
+  ]
+}
