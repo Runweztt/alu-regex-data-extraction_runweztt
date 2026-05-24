@@ -12,6 +12,18 @@ python src/main.py
 
 Output gets written to `output/sample-output.json`.
 
+## Structure
+
+```
+alu-regex-data-extraction_runweztt/
+├── input/
+│   └── raw-text.txt
+├── src/
+│   └── main.py
+├── output/
+│   └── sample-output.json
+└── README.md
+```
 
 
 ## What it extracts
@@ -29,4 +41,4 @@ Card numbers are never stored in full, only the masked version shows in the outp
 
 ## ALU emails
 
-There are 3 tiers — si, alumni, and official. They all share the alueducation.com domain so the check goes from most specific to least specific, otherwise alumni emails would get misclassified as official.
+There are 3 tiers  si, alumni, and official. They all share the alueducation.com domain so the check goes from most specific to least specific, otherwise alumni emails would get misclassified as official.
