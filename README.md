@@ -12,25 +12,14 @@ python src/main.py
 
 Output gets written to `output/sample-output.json`.
 
-## Structure
 
-```
-alu-regex-data-extraction_runweztt/
-├── input/
-│   └── raw-text.txt
-├── src/
-│   └── main.py
-├── output/
-│   └── sample-output.json
-└── README.md
-```
 
 ## What it extracts
 
-- **Emails** — sorted into alu official, alumni, si, and external
-- **URLs** — http and https only, strips trailing punctuation
-- **Phone numbers** — handles international formats like +250-788-123-456
-- **Credit cards** — validated with luhn algorithm, output is masked (last 4 digits only)
+- **Emails**  sorted into alu official, alumni, si, and external
+- **URLs**  http and https only, strips trailing punctuation
+- **Phone numbers**  handles international formats like +250-788-123-456
+- **Credit cards**  validated with luhn algorithm, output is masked (last 4 digits only)
 
 ## Security
 
